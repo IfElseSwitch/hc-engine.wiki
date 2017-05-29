@@ -45,17 +45,22 @@ def resolveDependencies(files):
     return [
         _resolveDependencies(name, displayname, files)
         for name, displayname, parent in files
-        if parent == None
+        if parent is None
     ]
 
 
 def buildFileTree():
     files = [
-        resolve(os.path.join(root, name).replace(sys.path[0], "", 1)[1:],
-         name.replace(".md", "", 1))
+        resolve(
+            os.path.join(root, name).replace(sys.path[0], "", 1)[1:],
+            name.replace(".md", "", 1)
+        )
         for root, dirs, files in os.walk(sys.path[0])
         for name in files
-        if name.endswith((".md"))
+        if name.endswith((".md")) and
+        not name == "_Sidebar.md" and
+        not name == "_Footer.md" and
+        not name == "_Header.md"
     ]
     return resolveDependencies(files)
 
