@@ -7,5 +7,6 @@ The specifications will be written as implementation of previous specifications 
 All interfaces should be extendable by developers, and all of its components replaced by other implementations.
 
 # Sections
+
 * [[Source Reader|Source-reader]]
 * [[Error Management|Error-management]]
