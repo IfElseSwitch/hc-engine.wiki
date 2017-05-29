@@ -19,6 +19,7 @@ A keyword is a word composed of consecutive non-white-space characters.
 
 All white-spaces characters are considered the same and consecutive white-spaces are ignored. 
 White-spaces only separate keywords.
+There is an exception however, in case of reading a string constant (text surrounded by " ), all characters will be considered.
 
 At any moment, we can access the last read keyword, and make the reader read the next keyword.
 We should also be able to easily determine if the source has been completely read.
