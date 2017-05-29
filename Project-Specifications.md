@@ -21,6 +21,7 @@ All white-spaces characters are considered the same and consecutive white-spaces
 White-spaces only separate keywords.
 
 At any moment, we can access the last read keyword, and make the reader read the next keyword.
+We should also be able to easily determine if the source has been completely read.
 
 #### Foreseen limitations
 
