@@ -76,8 +76,9 @@ try:
 except OSError as e:
     if e.errno != errno.ENOENT:
         raise
+tree = buildFileTree()
 with open("_Sidebar.md", "w") as sidebar:
     sidebar.write("__Index__\n")
-    for n, dn, ds in buildFileTree():
+    for n, dn, ds in tree:
         outputFile(sidebar, n, dn, ds, 0)
 # a = raw_input("Press enter: ")
