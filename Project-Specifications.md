@@ -8,13 +8,7 @@ The specifications will be written as implementation of previous specifications 
 
 All interfaces should be extendable by developers, and all of its components replaced by other implementations.
 
-## Data objects specifications
-
-This section is empty for now.
-
-## Business objects specifications
-
-### Source reader
+## Source reader
 
 The source reader is an object bound to a source code, represented as a character string.
 
@@ -29,7 +23,7 @@ At any moment, we can access the last read keyword, and make the reader read the
 We should also be able to easily determine if the source has been completely read.  
 Finally, we should be able to know which line of the source is being read, as well as the column of the last word read.
 
-#### Foreseen limitations
+### Foreseen limitations
 
 With theses specifications, languages using tabulations as delimiters (i.e. Python) cannot be interpreted. 
 Also, this forces to separate some symbols with white spaces, such as parentheses.
