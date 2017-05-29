@@ -48,3 +48,11 @@ The error message enclosed in the Exception should be as such :
 `HG Engine <Error type name> in <source file> at <Line>:<Column> : <Description>`
 
 Under normal usage, the library should not throw any other errors.
+
+### Error types
+
+The error types are : 
+* __Syntax error__ : An error thrown during building of the syntax tree.
+* __Execution error__ : An error thrown during execution of the syntax tree.
+    * __Operation error__ : A call has received wrong arguments.
+    * __Scope error__ : Trying to access a non-existent container.
