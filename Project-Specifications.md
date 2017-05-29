@@ -23,6 +23,7 @@ There is an exception however, in case of reading a string constant (text surrou
 
 At any moment, we can access the last read keyword, and make the reader read the next keyword.
 We should also be able to easily determine if the source has been completely read.
+Finally, we should be able to know which line of the source is being read, as well as the column of the last word read.
 
 #### Foreseen limitations
 
