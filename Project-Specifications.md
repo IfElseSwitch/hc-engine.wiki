@@ -14,7 +14,6 @@ They describe the overall strategy of reading and executing user code.
 * [[Error management|Error-management]]
 * [[Source reader|Source-reader]]
 * [[Script structure definition|Script-structure-definition]]
-* [[Script inner representation|Script-inner-representation]]
 * [[Script execution|Script-execution]]
 
 # Default Language
