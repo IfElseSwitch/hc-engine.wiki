@@ -18,20 +18,28 @@ def _make(path, current):
         if e.errno != errno.ENOENT:
             raise
     shortpath = path.replace(sys.path[0], "")
+    if shortpath.startswith("."):
+        return
     i = lastSeparator(shortpath)
     dirname = shortpath
     if i > -1:
         dirname = shortpath[i + 1:]
     if dirname == "":
         dirname = "Home"
-    foot = current + "[[" + dirname.replace("-", " ") + "|" + dirname + "]]"
+    link = dirname
+    if (dirname.startswith("#")):
+        link = shortpath.replace("\\", "")
+    foot = current + "[[" + dirname.replace("-", " ").replace("#", "").title() + "|" + link + "]]"
     with open(path + "\_Footer.md", "w") as footer:
         footer.write("__Navigation__\n")
         footer.write(foot)
     listdir = os.listdir(path)
+    prefix = shortpath + "\\"
+    if len(shortpath) == 0:
+        prefix = ""
     for f in listdir:
-        if os.path.isdir(f):
-            _make(f, foot + " > ")
+        if os.path.isdir(prefix + f):
+            _make(prefix + f, foot + " > ")
 
 
 def make():
