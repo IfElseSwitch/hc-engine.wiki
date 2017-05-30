@@ -11,8 +11,11 @@ All interfaces should be extendable by developers, and all of its components rep
 These are the mecanisms that are integral to the HC Engine.
 They describe the overall strategy of reading and executing user code.
 
-* [[Source Reader|Source-reader]]
-* [[Error Management|Error-management]]
+* [[Error management|Error-management]]
+* [[Source reader|Source-reader]]
+* [[Script structure definition|Script-structure-definition]]
+* [[Script inner representation|Script-inner-representation]]
+* [[Script execution|Script-execution]]
 
 # Default Language
 
