@@ -1,6 +1,7 @@
 __Index__
 * [[Project Specifications|Project-Specifications]]
     * [[Default Language|Project-Specifications#default-language]]
+        * [[Default Language Structure|Default-language-structure]]
     * [[Engine Core|Project-Specifications#engine-core]]
         * [[Script Structure Definition|Script-structure-definition]]
         * [[Script Execution|Script-execution]]
