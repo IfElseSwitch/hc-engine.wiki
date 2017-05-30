@@ -21,14 +21,19 @@ def _resolve(filepath, filename):
     dirname = filepath[:i]
     j = lastSeparator(dirname)
     if j == -1:
-        return (filename, dirname)
-    parent = dirname[:j]
+        parent = dirname
+    else:
+        parent = dirname[j+1:]
+    if parent.startswith("#"):
+        parent = dirname[:j] + parent
+    if (filename.startswith("#")):
+        return (parent + filename, parent)
     return (filename, parent)
 
 
 def resolve(filepath, filename):
     name, parent = _resolve(filepath, filename)
-    displayname = name.replace("-", " ")
+    displayname = filename.replace("-", " ").replace("#", "").title()
     return name, displayname, parent
 
 
@@ -48,6 +53,11 @@ def resolveDependencies(files):
         if parent is None
     ]
 
+def pageCondition(name):
+    return name.endswith(".md") and not name == "_Sidebar.md" and not name == "_Footer.md" and not name == "_Header.md"
+
+def refCondition(name):
+    return name.startswith("#") and not pageCondition(name)
 
 def buildFileTree():
     files = [
@@ -56,11 +66,8 @@ def buildFileTree():
             name.replace(".md", "", 1)
         )
         for root, dirs, files in os.walk(sys.path[0])
-        for name in files
-        if name.endswith((".md")) and
-        not name == "_Sidebar.md" and
-        not name == "_Footer.md" and
-        not name == "_Header.md"
+        for name in list(set().union(files, dirs))
+        if pageCondition(name) or refCondition(name)
     ]
     return resolveDependencies(files)
 
