@@ -8,7 +8,7 @@ All interfaces should be extendable by developers, and all of its components rep
 
 # Engine Core
 
-These are the mecanisms that are integral to the HC Engine.
+These are the mechanisms that are integral to the HC Engine.
 They describe the overall strategy of reading and executing user code.
 
 * [[Error management|Error-management]]
@@ -20,8 +20,8 @@ They describe the overall strategy of reading and executing user code.
 # Default Language
 
 The HC Engine should be shipped with a default interpretable language.  
-All of this language's keywords can be changed without changing the behaviour of the keyword.
-Also, all language functionnality can be replaced by other implementations, or the language replaced entirely.
+All of this language's keywords can be changed without changing the behavior of the keyword.
+Also, all language functionality can be replaced by other implementations, or the language replaced entirely.
 
 * [[Default language structure|Default-language-structure]]
-* [[Optionnal language features|Optionnal-language-features]]
+* [[Optional language features|Optional-language-features]]
