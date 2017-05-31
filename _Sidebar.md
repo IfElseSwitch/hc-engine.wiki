@@ -1,4 +1,4 @@
-__Index__
+__Wiki Summary__
 * [[Project Specifications|Project-Specifications]]
     * [[Default Language|Project-Specifications#default-language]]
         * [[Default Language Structure|Default-language-structure]]

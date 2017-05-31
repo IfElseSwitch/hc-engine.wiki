@@ -91,6 +91,6 @@ def make():
             raise
     tree = buildFileTree()
     with open("_Sidebar.md", "w") as sidebar:
-        sidebar.write("__Index__\n")
+        sidebar.write("__Wiki Summary__\n")
         for n, dn, ds in tree:
             outputFile(sidebar, n, dn, ds, 0)
