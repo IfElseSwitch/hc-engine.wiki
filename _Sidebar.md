@@ -8,5 +8,6 @@ __Wiki Summary__
         * [[Script Structure Definition|Script-structure-definition]]
         * [[Source Reader|Source-reader]]
         * [[Engine Entry Point|Engine-entry-point]]
+            * [[Default Scope|Engine-entry-point#default-scope]]
         * [[Script Execution|Script-execution]]
 * [[Home|Home]]
