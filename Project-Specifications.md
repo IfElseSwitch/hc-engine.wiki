@@ -11,11 +11,12 @@ All interfaces should be extendable by developers, and all of its components rep
 These are the mechanisms that are integral to the HC Engine.
 They describe the overall strategy of reading and executing user code.
 
-* [[Error management|Error-management]]
-* [[Source reader|Source-reader]]
-* [[Script structure definition|Script-structure-definition]]
-* [[Script execution|Script-execution]]
-* [[Engine entry point|Engine-entry-point]]
+* [[Error management]]
+* [[Source reader]]
+* [[Script structure definition]]
+* [[Execution scope]]
+* [[Script execution]]
+* [[Engine entry point]]
 
 # Default Language
 
@@ -23,5 +24,5 @@ The HC Engine should be shipped with a default interpretable language.
 All of this language's keywords can be changed without changing the behavior of the keyword.
 Also, all language functionality can be replaced by other implementations, or the language replaced entirely.
 
-* [[Default language structure|Default-language-structure]]
-* [[Optional language features|Optional-language-features]]
+* [[Default language structure]]
+* [[Optional language features]]
