@@ -3,10 +3,10 @@ Since the goal of this library is to execute user code, we should expect errors 
 From the library standpoint, such errors should be handled by throwing a specialized exception.
 
 All exceptions should contain as information : 
-* Source file
-* Line of code executed
-* Column of the keyword executed
-* Error type name
+* Textual line of code containing the error,
+* Line number of code executed,
+* Column of the keyword executed,
+* Error type name,
 * Description of the error.
 
 The error message enclosed in the Exception should be as such :  
