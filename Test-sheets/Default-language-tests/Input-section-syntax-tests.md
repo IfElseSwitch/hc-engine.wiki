@@ -10,7 +10,7 @@
 | 5 | Int                |  yes  |            |      |                       |
 | 6 | $x $y is Int       |  yes  |            |      |                       |
 | 7 | $x is Int $y is Int|  no   | $x         | int  |assert $y doesn't exist|
-| 7 | $x is Int $y       |  no   | $x         | int  |assert $y doesn't exist|
+| 8 | $x is Int $y       |  no   | $x         | int  |assert $y doesn't exist|
 
 # List of declarations tests
 
@@ -21,8 +21,8 @@
 | 2 | ( $x is $y is Int )         |  yes  |             |       |                                   |
 | 3 | ( $x $y is Int )            |  yes  |             |       |                                   |
 | 4 | ( $x is Int y is Int )      |  yes  |             |       |                                   |
-| 4 | ( $x is Int $y )            |  yes  |             |       |                                   |
-| 5 | ( $x is Int $y is Int ) $z  |  no   |  $x, $y     |int,int| assert $z doesn't exists.         |
+| 5 | ( $x is Int $y )            |  yes  |             |       |                                   |
+| 6 | ( $x is Int $y is Int ) $z  |  no   |  $x, $y     |int,int| assert $z doesn't exists.         |
 
 # Input section tests
 
