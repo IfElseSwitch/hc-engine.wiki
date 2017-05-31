@@ -2,6 +2,7 @@ __Index__
 * [[Project Specifications|Project-Specifications]]
     * [[Default Language|Project-Specifications#default-language]]
         * [[Default Language Structure|Default-language-structure]]
+    * [[Execution Scope|Execution-scope]]
     * [[Engine Core|Project-Specifications#engine-core]]
         * [[Error Management|Error-management]]
         * [[Script Structure Definition|Script-structure-definition]]
