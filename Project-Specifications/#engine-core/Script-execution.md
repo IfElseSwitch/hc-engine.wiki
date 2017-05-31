@@ -11,12 +11,13 @@ When prompted to execute one operation, the execution will move forward the exec
 
 For example, when executing this script in default language :  
 `loop $i in range 2 ( if is_even $i ( print $i ) )`  
-We get the following sequence of operations :  
-| # |Operation |Return|
-|---|----------|------|
-| 0 | range 10 |{0,1} |
-| 1 |   $i=0   | null |
-| 2 |is_even $i| true |
-| 3 | print $i | null |
-| 4 |   $i=1   | null |
-| 5 |is_even $i|false |
+We get the following sequence of operations:
+
+| # |Operation |Return|  
+|---|----------|------|  
+| 0 | range 10 |{0,1} |  
+| 1 |   $i=0   | null |  
+| 2 |is_even $i| true |  
+| 3 | print $i | null |  
+| 4 |   $i=1   | null |  
+| 5 |is_even $i|false |  
