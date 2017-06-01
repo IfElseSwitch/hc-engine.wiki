@@ -33,3 +33,8 @@ For the tests, the scope must contain:
 * A type named Int with a Constant reader which can read constants formed of decimal characters.
 * A type named String with a Constant reader which can read constants formed by a " character, alphanumerical characters (including whitespaces), and another " character.
 
+| # | constant call | error | value | error type |
+|---|---------------|-------|-------|------------|
+| 0 | `1`           | no    | 1     |            |
+| 1 | `"the cat"`   | no    |the cat|            |
+| 2 | `[wrong]`     | yes   |       | syntax     |   
