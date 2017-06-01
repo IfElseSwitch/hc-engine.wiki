@@ -101,6 +101,6 @@ The executions of a variable fetches it's value in the [[Execution scope|Executi
 
 If the [[Execution scope|Execution-scope]] does not contain a value for the variable, a [[scope error|Error-management]] is thrown.
 
-### Contant
+### Constant
 
 A constant is a word accepted by an exposed type as a textual representation of the type.
