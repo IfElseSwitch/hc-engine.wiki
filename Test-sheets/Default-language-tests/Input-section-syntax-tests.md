@@ -31,5 +31,5 @@
 | 1 | `input ( $x is Int $y is Int )`    |  no   | $x, $y      |int,int|                                   |
 | 2 | `input $x is Int $y is Int`        |  no   | $x          | int   | assert $y doesn't exist           |
 | 3 | `input ( $x is Int $y is Int) $z`  |  no   | $x, $y      |int,int| assert $z doesn't exist           |
-| 4 | `( $x is Int  $y is Int `)         |  yes  |             |       |                                   |
+| 4 | `( $x is Int  $y is Int )`         |  yes  |             |       |                                   |
 | 5 | `$x is Int`                        |  yes  |             |       |                                   |
