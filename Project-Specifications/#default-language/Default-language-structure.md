@@ -82,7 +82,7 @@ The execution of a if is done by executing the [[operation|Default-language-stru
 
 ## Operation
 
-An operation can be a [[call|Default-language-structure#call]] or a [[variable|Default-language-structure#variable]]
+An operation can be a [[call|Default-language-structure#call]], a [[variable|Default-language-structure#variable]] or a [[constant|Default-language-structure#constant]]
 
 ### Call
 
@@ -100,3 +100,7 @@ A variable is composed of a **$** sign immediately followed by **alphanumerical 
 The executions of a variable fetches it's value in the [[Execution scope|Execution-scope]], and sends it as a result.
 
 If the [[Execution scope|Execution-scope]] does not contain a value for the variable, a [[scope error|Error-management]] is thrown.
+
+### Contant
+
+A constant is a word accepted by an exposed type as a textual representation of the type.
