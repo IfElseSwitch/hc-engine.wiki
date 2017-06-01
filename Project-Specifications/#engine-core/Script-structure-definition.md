@@ -5,6 +5,7 @@ A syntax tree is a single [[Syntax tree item|Script-structure-definition#syntax-
 
 A syntax tree item should provide the following functionalities : 
 * Defines the logic for executing the syntax tree node, using a [[Source reader|Source-reader]] and an [[Execution scope|Execution-scope]].
+* Defines the logic to know if a keyword indicates the node.
 
 # Syntax tree example
 
