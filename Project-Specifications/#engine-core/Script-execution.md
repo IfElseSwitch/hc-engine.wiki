@@ -15,7 +15,7 @@ We get the following sequence of operations:
 
 | # |Operation |Return|  
 |---|----------|------|  
-| 0 | range 10 |{0,1} |  
+| 0 | range 2  |{0,1} |  
 | 1 |   $i=0   | null |  
 | 2 |is_even $i| true |  
 | 3 | print $i | null |  
