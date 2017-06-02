@@ -29,6 +29,6 @@ For the tests, the scope must contain:
 
 | # | script                                             | error | exec trace                                   |error type|
 |---|----------------------------------------------------|-------|----------------------------------------------|----------|
-| 0 | `loop $i in range 10 testarg $i`                   | no    | [0,...,9], null, 0, null, 1, null, 2, null, 3, null, 4, null, 5, null, 6, null, 7, null, 8, null, 9      |          |
-| 1 | `loop while false testargs $z`                     | no    | false                                        |          |
-| 2 | `loop while inf $x 10 ( testarg $x let $x add $x 1 )`| no    | 0, 10, true, 0, null, 1, 10, true, 1, null, 2, 10, true, 2, null, (repeat to 9)]|        |
+| 0 | `loop $i in range 2 testarg $i`                    | no    | 2, [0,...,1], null, true, "$i", 0, 0, null, true, "$i", 1, 1, false      |          |
+| 1 | `loop while false testargs $z`                     | no    | false, false                                |          |
+| 2 | `loop while inf $x 2 ( testarg $x let $x add $x 1 )`| no    | "$i", 0, 2, true, true, "$i", 0, 0, "$i", 0, 1, 1, null, "$i", 1, 2, true, true, "$i", 1, 1, "$i", 1, 1, 2, null, "$i", 2, 2, false, false|        |
