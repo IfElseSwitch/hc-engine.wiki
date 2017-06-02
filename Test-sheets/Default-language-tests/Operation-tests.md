@@ -16,6 +16,7 @@ For the tests, the scope must contain:
 * A call named testargs which takes one int argument and returns the given argument;
 * A variable named $x bound to the value 1.
 * A type named Int with a Constant reader which can read constants formed of decimal characters.
+* A type named String with a Constant reader which can read constants formed by a " character, alphanumerical characters (including whitespaces), and another " character.
 
 | # | call          | error | value | error type |
 |---|---------------|-------|-------|------------|
@@ -25,6 +26,7 @@ For the tests, the scope must contain:
 | 3 | `testcall $x` | no    | "OK"  |            |
 | 4 | `testargs`    | yes   |       |  syntax    |
 | 5 | `testargs 2`  | no    |   2   |            |
+| 5 |`testargs "OK"`| no    |   2   |  operation |
 
 # Constant tests
 
