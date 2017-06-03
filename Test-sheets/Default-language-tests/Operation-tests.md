@@ -40,3 +40,16 @@ For the tests, the scope must contain:
 | 0 | `1`           | no    | 1     |            |
 | 1 | `"the cat"`   | no    |the cat|            |
 | 2 | `[wrong]`     | yes   |       | syntax     |   
+
+# Assignation tests
+
+For the tests, the scope must contain:
+
+* A type named Int with a Constant reader which can read constants formed of decimal characters.
+* A variable named $x bound to the value 1.
+
+| # | assignation call | error | in scope | not in scope | error type |
+|---|------------------|-------|----------|--------------|------------|
+| 0 | `set $x 2`       | no    | $x=2     | $y           |            |
+| 1 | `set $y 1`       | no    | $x, $y=1 | $z           |            |
+| 2 | `set 2 $y`       | yes   |          |              | syntax     |

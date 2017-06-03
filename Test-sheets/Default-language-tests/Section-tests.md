@@ -30,4 +30,4 @@ For the tests, the scope must contain:
 |---|----------------------------------------------------|-------|----------------------------------------------|----------|
 | 0 | `loop $i in range 2 testarg $i`                    | no    | 2, [0,...,1], null, true, "$i", 0, 0, null, true, "$i", 1, 1, false      |          |
 | 1 | `loop while false testargs $z`                     | no    | false, false                                |          |
-| 2 | `loop while inf $x 2 ( testarg $x set $x add $x 1 )`| no    | "$x", 0, 2, true, true, "$x", 0, 0, "$x", 0, 1, 1, null, "$x", 1, 2, true, true, "$x", 1, 1, "$x", 1, 1, 2, null, "$i", 2, 2, false, false|        |
+| 2 | `loop while inf $x 2 ( testargs $x set $x add $x 1 )`| no    | "$x", 0, 2, true, true, "$x", 0, 0, "$x", 0, 1, 1, null, "$x", 1, 2, true, true, "$x", 1, 1, "$x", 1, 1, 2, null, "$x", 2, 2, false, false|        |
