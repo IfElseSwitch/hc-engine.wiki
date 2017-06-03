@@ -82,7 +82,13 @@ The execution of a if is done by executing the [[operation|Default-language-stru
 
 ## Operation
 
-An operation can be a [[call|Default-language-structure#call]], a [[variable|Default-language-structure#variable]] or a [[constant|Default-language-structure#constant]]
+An operation can be an [[assignation|Default-language-structure#assignation]], a [[call|Default-language-structure#call]], a [[variable|Default-language-structure#variable]] or a [[constant|Default-language-structure#constant]]
+
+### Assignation
+
+An assignation is composed of the **assignation keyword** (by default, "set") followed by a variable and an operation.
+
+The execution of an assignation will read the variable name (not its value) then execute the operation, then set the value bound to the variable name n the scope to the last returned value of the operation.
 
 ### Call
 
