@@ -89,6 +89,7 @@ An operation can be an [[assignation|Default-language-structure#assignation]], a
 An assignation is composed of the **assignation keyword** (by default, "set") followed by a variable and an operation.
 
 The execution of an assignation will read the variable name (not its value) then execute the operation, then set the value bound to the variable name n the scope to the last returned value of the operation.
+An assignation will return a null when done.
 
 ### Call
 
