@@ -1,5 +1,5 @@
-The script structure definition is aan object which allows to create a syntax tree from a source reader.
-A syntax tree is a single [[Syntax tree item|Script-structure-definition#syntax-tree-items]] which represents the script itself.
+The script structure definition is done by defining Syntax tree items and their relation to one another.
+The root is a single [[Syntax tree item|Script-structure-definition#syntax-tree-items]] which represents the script itself.
 
 # Syntax tree items
 
@@ -14,7 +14,7 @@ For example, when interpreting this script in default language :
 We get the following syntax tree (simplified):
 * script
     * loop 
-        * loop:identifier = "i"
+        * loop:identifier = "$i"
         * loop:source 
             * call
                 * call:name="range"
@@ -29,11 +29,11 @@ We get the following syntax tree (simplified):
                             * call:name = "is_even"
                             * call:parameters
                                 * dollar call
-                                    * identifier = "i"
+                                    * identifier = "$i"
                     * if:then
                         * list
                             * call
                                 * call:name = "print"
                                 * call:parameters
                                     * dollar call
-                                        * dollar call:identifier = "i"
+                                        * dollar call:identifier = "$i"
